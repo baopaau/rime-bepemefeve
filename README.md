@@ -56,6 +56,8 @@
   -  `./bepemefeve_eten26ext.schema.yaml`
 - [注音 許氏鍵盤改](#hsukeymod)
   -  `./bepemefeve_hsukeymod.schema.yaml`
+- [小鶴雙拼](#flypy)
+  - `./bepemefeve_flypy.schema.yaml`
 
 
 
@@ -264,6 +266,39 @@
 *「許氏鍵盤改」鍵盤排列（高亮的按鍵不同於標準「許氏鍵盤」）*
 
 配方位置：`./bepemefeve_hsukeymod.schema.yaml`\
+碼表位置：`./bepemefeve.dict.yaml`
+
+## 雙拼輸入方案
+
+<a name="flypy"></a>
+
+### 小鶴雙拼
+*全稱：老國音小鶴雙拼*
+
+以[小鶴雙拼](https://github.com/rime/rime-double-pinyin)的鍵位為底，補上老國音多出來的音，每個音節固定兩鍵：第一鍵聲母，第二鍵韻母，第三鍵可以按聲調，不按也行。
+
+老國音的音節比普通話多（不計調 535 個對 403 個），多出的是尖團、ㄫㄬㄪ 三個聲母，以及 ㄧㄞ、ㄧㄛ、獨立的 ㄝ 這些韻。這個方案在小鶴的基礎上只動了很少的地方：
+
+* `ng`（ㄫ）借用 `A` 鍵，`ny`（ㄬ）借用 `N` 鍵；`v`（ㄪ）本來就在 `V` 鍵上
+* `uei` 放到 `W` 鍵（小鶴在 `V`），`uo` 放到 `T` 鍵（小鶴在 `O`，和 `o` 同鍵）
+* 新增 `io` → `O`、`iai` → `D`、單獨成韻的 `ee`（ㄝ）→ `P`
+* `ㄗㄧ／ㄘㄧ／ㄙㄧ` 和 `ㄗ／ㄘ／ㄙ` 同碼，雙拼裏不再區分
+
+拼音寫法沿用本專案各家拼音方案的習慣，略有調整：`ㄩ` 寫 `yu`、`ㄠ／ㄡ` 寫 `au`／`eu`、`ㄨㄥ／ㄩㄥ` 寫 `ung`／`yung`、`ㄝ` 寫 `ee`、尖音 `ㄗㄧ` 寫 `zyi`。
+
+輸入法說明：
+- 聲母：`b p m f v d t n l g k h j q x r z c s` 用自己的鍵；`zh`→`V`、`ch`→`I`、`sh`→`U`；`ng`→`A`、`ny`→`N`
+- 零聲母：拼式第一個字母當聲母，如 ㄨㄟ=`ww`、ㄨㄣ=`wf`、ㄧㄤ=`yh`
+- 空韻母：ㄓ=`vi`、ㄔ=`ii`、ㄕ=`ui`、ㄖ=`ri`
+- 分別以數字鍵`6`、`7`、`8`、`9`、`0`輸入聲調：`ˉ`陰、`ˊ`陽、`ˇ`上、`ˋ`去、`˙`入，可以省略
+- 字表裏全部 1,826 個注音串都能用兩鍵打出；同碼的音節有 54 組，只影響候選多寡
+
+完整的拼音對照和鍵位說明見 [bepemefeve_flypy](https://github.com/SiqYin/bepemefeve_flypy)。
+
+![](assets/keyboard-layout-bepemefeve-flypy.png)\
+*「小鶴雙拼」注音／拼音對照與鍵位圖（藍色為小鶴沒有的新內容，橙色為指法與小鶴不同）*
+
+配方位置：`./bepemefeve_flypy.schema.yaml`\
 碼表位置：`./bepemefeve.dict.yaml`
 
 ## 鳴謝
